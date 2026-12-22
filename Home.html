@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrintHive | Welcome</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #0d0d0d;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 22px 7%;
+      border-bottom: 1px solid #292929;
+    }
+
+    header h2 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 65px 22px;
+    }
+
+    .hero {
+      margin-bottom: 45px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 60px);
+      margin: 0 0 15px;
+    }
+
+    .hero p {
+      color: #aaa;
+      font-size: 17px;
+      line-height: 1.7;
+      max-width: 520px;
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .link-card {
+      display: block;
+      background: #171717;
+      border: 1px solid #292929;
+      border-radius: 14px;
+      padding: 25px;
+      color: #fff;
+      text-decoration: none;
+      transition: border-color .2s, transform .2s;
+    }
+
+    .link-card:hover {
+      border-color: #9ddcff;
+      transform: translateY(-3px);
+    }
+
+    .link-card .emoji {
+      font-size: 30px;
+      margin-bottom: 18px;
+    }
+
+    .link-card h2 {
+      font-size: 20px;
+      margin: 0 0 9px;
+    }
+
+    .link-card p {
+      color: #aaa;
+      line-height: 1.5;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .arrow {
+      display: block;
+      margin-top: 22px;
+      color: #9ddcff;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 35px 15px;
+      border-top: 1px solid #292929;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>PrintHive</h2>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Welcome to the Hive.</h1>
+    <p>
+      Your central place for everything PrintHive.
+      Explore our shop, find order information,
+      get answers, or contact our support team.
+    </p>
+  </section>
+
+  <section class="links">
+
+    <a class="link-card" href="https://printhive3d.vercel.app">
+      <div class="emoji">🛍️</div>
+      <h2>Shop</h2>
+      <p>Explore our collection of 3D-printed products.</p>
+      <span class="arrow">Visit Shop →</span>
+    </a>
+
+    <a class="link-card" href="https://printhive3d.vercel.app/info.html">
+      <div class="emoji">📦</div>
+      <h2>Order Information</h2>
+      <p>Learn about orders, processing, shipping, and tracking.</p>
+      <span class="arrow">Learn More →</span>
+    </a>
+
+    <a class="link-card" href="https://printhive3d.vercel.app/faqs.html">
+      <div class="emoji">❓</div>
+      <h2>FAQs</h2>
+      <p>Find answers to common PrintHive questions.</p>
+      <span class="arrow">View FAQs →</span>
+    </a>
+
+    <a class="link-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=printhivebeesiness@outlook.com&su=PrintHive%20Support">
+      <div class="emoji">💬</div>
+      <h2>Support</h2>
+      <p>Need assistance? Send our business an email.</p>
+      <span class="arrow">Contact Support →</span>
+    </a>
+
+  </section>
+</main>
+
+<footer>
+  © PrintHive. Made with creativity.
+</footer>
+
+</body>
+</html>
