@@ -3,6 +3,14 @@
     {
       "source": "/faqs",
       "destination": "/faqs.html"
+    },
+    {
+      "source": "/info",
+      "destination": "/info.html"
+    },
+    {
+      "source": "/home",
+      "destination": "/home.html"
     }
   ]
 }
