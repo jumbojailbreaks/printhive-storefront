@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQs | PrintHive</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #f5f5f5;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #292929;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #f5f5f5;
+      text-decoration: none;
+    }
+
+    .back {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .back:hover {
+      color: white;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px 45px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: #aaa;
+      font-size: 16px;
+    }
+
+    .faq-container {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 10px 22px 80px;
+    }
+
+    .category {
+      margin: 35px 0 15px;
+      font-size: 20px;
+    }
+
+    details {
+      background: #171717;
+      border: 1px solid #292929;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    summary {
+      padding: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 23px;
+      color: #aaa;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      padding: 0 20px 20px;
+      color: #aaa;
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #292929;
+      padding: 30px 8%;
+      text-align: center;
+      color: #888;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="/" class="logo">PrintHive</a>
+    <a href="/" class="back">← Back to Store</a>
+  </header>
+
+  <section class="hero">
+    <h1>Frequently Asked Questions</h1>
+    <p>Everything you need to know about shopping with PrintHive.</p>
+  </section>
+
+  <main class="faq-container">
+
+    <h2 class="category">Orders & Shopping</h2>
+
+    <details>
+      <summary>How do I place an order?</summary>
+      <p>Browse our storefront, select a product, and follow the product's ordering link to complete your purchase.</p>
+    </details>
+
+    <details>
+      <summary>Where do I purchase PrintHive products?</summary>
+      <p>Each product listing includes a link to its ordering page. Check the individual product listing for details.</p>
+    </details>
+
+    <details>
+      <summary>Can I change or cancel my order?</summary>
+      <p>Order changes and cancellations depend on the platform processing your purchase. Please contact the seller or ordering platform for assistance.</p>
+    </details>
+
+    <h2 class="category">Products & 3D Printing</h2>
+
+    <details>
+      <summary>Are PrintHive products 3D printed?</summary>
+      <p>PrintHive specializes in 3D-printed products and accessories.</p>
+    </details>
+
+    <details>
+      <summary>Will my product look exactly like the pictures?</summary>
+      <p>We aim to represent our products accurately. Small differences in color or surface finish may occur with 3D printing.</p>
+    </details>
+
+    <details>
+      <summary>Are products available in different colors?</summary>
+      <p>Color availability depends on the individual product listing and its available options.</p>
+    </details>
+
+    <h2 class="category">Shipping & Returns</h2>
+
+    <details>
+      <summary>How long does shipping take?</summary>
+      <p>Shipping times depend on the product, fulfillment process, and delivery location. Check the ordering page for the latest information.</p>
+    </details>
+
+    <details>
+      <summary>How can I track my order?</summary>
+      <p>Use the order confirmation or tracking information provided by the platform where you placed your order.</p>
+    </details>
+
+    <details>
+      <summary>What if my order arrives damaged?</summary>
+      <p>Contact the seller or ordering platform as soon as possible and include details about the issue.</p>
+    </details>
+
+    <h2 class="category">About PrintHive</h2>
+
+    <details>
+      <summary>What is PrintHive?</summary>
+      <p>PrintHive is a 3D printing storefront offering creative products and accessories.</p>
+    </details>
+
+    <details>
+      <summary>How can I contact PrintHive?</summary>
+      <p>For questions or support, reach out using the contact information provided on our website.</p>
+    </details>
+
+  </main>
+
+  <footer>
+    <p>© 2026 PrintHive. All rights reserved.</p>
+    <p style="margin-top: 10px;">
+      <a href="/">Home</a>
+    </p>
+  </footer>
+
+</body>
+</html>
